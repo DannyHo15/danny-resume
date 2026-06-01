@@ -1,0 +1,331 @@
+%-------------------------
+% Resume in Latex
+% Author : Vaishanth
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}%\setmainfont{Times New Roman}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\RequirePackage{tikz}
+\RequirePackage{xcolor}
+
+\definecolor{cvblue}{HTML}{0E5484}
+\definecolor{black}{HTML}{130810}
+\definecolor{darkcolor}{HTML}{0F4539}
+\definecolor{cvgreen}{HTML}{3BD80D}
+\definecolor{taggreen}{HTML}{00E278}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\colorlet{name}{black}
+\colorlet{tagline}{darkcolor}
+\colorlet{heading}{darkcolor}
+\colorlet{headingrule}{cvblue}
+\colorlet{accent}{darkcolor}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% \usepackage[T1]{fontenc}
+% \usepackage[T1]{fontenc}
+% \usepackage{cochineal}
+% \usepackage{fourier}
+
+% \usepackage{fontspec}
+% \usepackage{polyglossia}
+% \setmainlanguage{german}
+% \setmainfont{Times New Roman}
+
+% serif
+\usepackage{CormorantGaramond}
+\usepackage{charter}
+
+% \pagestyle{fancy}
+% \fancyhf{}  % clear all header and footer fields
+% \fancyfoot{}
+% \renewcommand{\headrulewidth}{0pt}
+% \renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+
+\definecolor{airforceblue}{rgb}{0.36, 0.54, 0.66}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\large#1} & \textbf{\small #2} \\
+      \textit{\large#3} & \textit{\small #4} \\
+      
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeSingleSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\large#1} & \textbf{\small #2} \\
+      
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.1in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand\sbullet[1][.5]{\mathbin{\vcenter{\hbox{\scalebox{#1}{$\bullet$}}}}}
+
+%-------------------------------------------\usepackage{fontspec}
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+%----------HEADING----------
+
+\begin{center}
+    {\huge Hồ Thành Danh} \\ \vspace{2pt} 
+    {+84 396626628} ~ 
+    \small{-}
+    \href{mailto:thanhdanh.ute2002@gmail.com}{\color{blue}{thanhdanh.ute2002@gmail.com}} ~
+    \small{-}
+    \href{https://www.linkedin.com/in/th\%C3\%A0nh-danh-75a518234/}{\color{blue}{Thành Danh | LinkedIn}} ~
+    \small{-}
+    \href{https://github.com/DannyHo15}{\color{blue}{DannyHo15 (github.com)}} ~
+    \vspace{-7pt}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{\color{airforceblue}EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {HCMC University of Technology and Engineering}{Ho Chi Minh City}
+      {Software Engineering - GPA: 3.18}{2020 - 2024}
+    \vspace{-4pt}
+  \resumeSubHeadingListEnd
+  \vspace{-10pt}
+
+%-----------PROGRAMMING SKILLS-----------
+\section{\color{airforceblue}TECHNICAL SKILLS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{\normalsize{Programming Languages:}}{ \normalsize{Go, JavaScript, TypeScript, Python, SQL, HTML/CSS}} \\
+      \vspace{1.2pt}
+
+     \textbf{\normalsize{Frontend:}}{ \normalsize{React, Next.js, Angular, React Native, Ionic}} \\
+      \vspace{1.2pt}
+
+     \textbf{\normalsize{Backend:}}{ \normalsize{NestJS, ExpressJS, Django, Gin}} \\
+      \vspace{1.2pt}
+
+     \textbf{\normalsize{Development Tools:}}{ \normalsize{Git, Docker, NX}} \\
+      \vspace{1.2pt}
+     \textbf{\normalsize{UI Libraries:}}{ \normalsize{Material, Bootstrap, Tailwind CSS, Antd, Chakra UI, Shadcn UI, Styled-Components}} \\
+      \vspace{1.2pt}
+     % copy and paste above textbf block to add more 
+     }}
+ \end{itemize}
+ \vspace{-16pt}
+ 
+ %-----------EXPERIENCE-----------
+\section{\color{airforceblue}WORK EXPERIENCE}
+  \resumeSubHeadingListStart
+\resumeSubheading
+      {Software Engineer}{} 
+      {NNG Company Limited, Ho Chi Minh City}{August 2022 – Present}
+      \resumeItemListStart
+            \resumeItem{\normalsize{Enhanced an \textbf{e-commerce platform}, improving user experience by reducing product page load time from \textbf{8s} to \textbf{1s} through algorithm optimization, lazy loading, and caching techniques.}}
+            \resumeItem{\normalsize{Led a team of 4 in addressing penetration testing issues for an \textbf{IoT project} on water and energy management for a Singaporean client \color{blue}\underline{(\href{https://flotech.com.sg/}{Flotech})}\color{black}, resolving \textbf{3 high, 13 medium, and 8 low-risk vulnerabilities}.}}
+             \resumeItem{\normalsize{Designed an offline map server using \textbf{OpenStreetMap}, \textbf{MapBox}, and \textbf{NodeJS} to ensure data security and fulfill customer requirements.}}
+            \resumeItem{\normalsize{Migrated multiple Angular projects from \textbf{multi-repositories} to a \textbf{monorepository} architecture using NX.}}  
+      \resumeItemListEnd
+    \resumeSubheading
+      {\textbf{Intern}}{} 
+      {R2S Academy, Ho Chi Minh City}{March 2022 – June 2022}
+      \resumeItemListStart
+            \resumeItem{\normalsize{Developed a \textbf{residential management web app} for Estella Apartments using React, providing a user-friendly interface to streamline resident and service management tasks.}}  
+      \resumeItemListEnd  
+
+      
+
+
+    % copy and paste above resumeSubheading block to add more 
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+
+ %-----------PROJECTS-----------
+\section{\color{airforceblue}PROJECTS}
+    \vspace{1pt}
+    \textbf{Avatar48 - AI Agent Launchpad on Solana}
+    \vspace{-4pt}
+    \resumeItemListStart
+        \resumeItem{\normalsize{\textbf{Tech Stack: }NestJS, Next.js 15, Angular, TypeScript, Solana Web3 (Metaplex, Raydium, Mercurial AMM), Uniswap SDK, Privy, QuickNode, BullMQ, Redis, AWS (S3/SES/SNS/DynamoDB), Socket.IO, GSAP, TailwindCSS}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Engineered the backend of a token \textbf{launchpad for AI agents} on Solana — built bonding-curve creation, agent tokenization, holder tracking, and trade-history APIs across \textbf{38+ NestJS modules} using \textbf{CQRS} (commands/handlers) and event-driven architecture.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Integrated \textbf{multi-chain swap routing} with Raydium SDK on Solana and \textbf{Uniswap Smart Order Router} on Base — including on-chain transaction-instruction generation and fee calculation.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Streamed real-time on-chain events via \textbf{QuickNode webhooks} into \textbf{BullMQ} queues for leaderboard, rewards, and tracked-token updates; pushed live trades to the UI through Socket.IO. Instrumented the backend with \textbf{OpenTelemetry}.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Built the Next.js DApp with \textbf{Privy} wallet auth, Twitter/GitHub OAuth, \textbf{TradingView charts + custom datafeed}, OKX DEX widget, React Query and Zustand — covering agent-create, trading, profile, and leaderboard flows.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Shipped a Next.js 15 landing page in \textbf{4 locales (EN/JA/ZH-CN/ZH-TW)} with GSAP-driven full-screen section navigation and KeenSlider mobile gestures; developed an Angular CMS to manage agents, content, and operations. \href{https://avatar48.ai/}{\color{blue}\underline{Visit Site}}}}
+    \resumeItemListEnd
+    \vspace{1pt}
+    \textbf{Qimen - Chinese Metaphysics Mobile App}
+    \vspace{-4pt}
+    \resumeItemListStart
+        \resumeItem{\normalsize{\textbf{Tech Stack: }React Native 0.79, Expo 53, Expo Router, React 19, TypeScript, TanStack Query (react-query-kit), Zustand, Redux Toolkit, NativeWind/TailwindCSS, MMKV, Firebase (Auth/Analytics/App Check), Sentry, react-native-iap, i18next}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Built a cross-platform iOS/Android app for \textbf{Qimen Dunjia (奇门遁甲)} metaphysics — implementing Qimen dashboard, destiny analysis, strategic planning, and feng shui modules with chart visualizations using react-native-chart-kit and gifted-charts.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Applied a \textbf{Clean Architecture} (entity / repo / usecase / infra / presentations) to keep business rules independent of UI, enabling unit-testable use cases and swappable data sources.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Integrated \textbf{in-app purchases} (react-native-iap) for subscription flows, \textbf{biometric authentication} (expo-local-authentication), and \textbf{Firebase Auth} with App Check for secure API access.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Set up \textbf{multi-environment builds (dev/staging/production)} via EAS, with \textbf{Sentry} crash monitoring, Firebase Analytics, MMKV storage, and i18next localization.}}
+    \resumeItemListEnd
+    \vspace{1pt}
+    \textbf{Maintenance Management Software }
+    \vspace{-4pt}
+    \resumeItemListStart
+        \resumeItem{\normalsize{\textbf{Tech Stack: }React, TanStack Query, Ant Design, UmiJS}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Implemented core features such as equipment management, employee tracking, maintenance scheduling, and inventory visualization.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Integrated role-based access control and JWT-based architecture to enhance application security.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Successfully deployed for Gạch Men Ý Mỹ, showcasing the application’s reliability and efficiency.}}
+    \resumeItemListEnd
+    \vspace{1pt}
+    \textbf{Doctor Beep}
+    \vspace{-4pt}
+    \resumeItemListStart
+        \resumeItem{\normalsize{\textbf{Tech Stack: }Angular, Ionic, GraphQL, Ant Design, TailwindCSS, Django}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Created a web app for doctors to monitor patient health, manage appointments, and track income.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Integrated Google Meet for seamless online consultations.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Developed a mobile app with Ionic, offering a user-friendly interface to measure health parameters using the Linktop 6-in-1 device and enabling appointment scheduling.\href{https://doctorbeep.com/}{\color{blue}\underline{Try it!}}}}
+    \resumeItemListEnd
+    \vspace{1pt}
+    \textbf{Printzy}
+    \vspace{-4pt}
+    \resumeItemListStart
+        \resumeItem{\normalsize{\textbf{Tech Stack: }Nextjs, NestJS, RESTful APIs, Python, DALL-E, U2NET, GHTK, VNPAY, Shadcn, Fabricjs, TailwindCSS}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Developed a Print-on-Demand (POD) platform and an advanced product customization system using U2NET and DALL-E models for intelligent image processing.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Integrated payment functionality via VNPAY and shipping management using Giao Hàng Tiết Kiệm (GHTK).}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Designed both the frontend and backend architecture to ensure seamless operations. \href{https://github.com/DannyHo15/printzy-ui} {\color{blue}\underline{Frontend}}, \href{https://github.com/DannyHo15/printzy-be} {\color{blue}\underline{Backend}}
+        }}
+    \resumeItemListEnd
+    \vspace{1pt}
+    \textbf{ChatGPT Mobile App}
+    \vspace{-4pt}
+    \resumeItemListStart
+        \resumeItem{\normalsize{\textbf{Tech Stack: }React Native, MMKV, Clerk, OpenAI, SQLite}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Integrated OpenAI APIs to build a ChatGPT mobile app with an intuitive interface, enhancing user experience.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Simplified authentication flows using Clerk for seamless sign-ups and logins.}}
+        \vspace{-4pt}
+        \resumeItem{\normalsize{Project available on \href{https://github.com/DannyHo15/ChatGPT-mobile}{\color{blue}\underline{GitHub}}.}}
+    \resumeItemListEnd
+   
+ \vspace{-12pt}
+%
+
+%-----------Publications---------------
+
+
+%-----------EXTRACURRICULAR---------------
+\section{\color{airforceblue}EXTRACURRICULAR ACTIVITIES}
+    
+      \resumeItemListStart
+        
+        \resumeItem{\normalsize{\textbf{Member} in Google Developer Student Clubs - } {2021 - 2022}}    
+        \vspace{-5pt}
+
+        % copy and paste above resumeItem block to add more 
+      \resumeItemListEnd 
+      
+\vspace{-12pt}
+
+\end{document}
